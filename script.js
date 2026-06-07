@@ -1,0 +1,4 @@
+/*
+  This file is intentionally kept for the original project structure.
+  All active JavaScript for the site now lives in index.js to avoid duplicate logic.
+*/
