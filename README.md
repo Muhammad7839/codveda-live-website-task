@@ -33,4 +33,4 @@ Then open `http://127.0.0.1:4173/index.html` in your browser.
 
 ## Live Demo
 
-Live demo: [Add your deployed link here](https://example.com)
+Live demo: [Add your deployed link here](https://codveda-live-website-task.vercel.app)
